@@ -1,0 +1,51 @@
+# Echo Table
+An Echo table is a custom utility block used to apply the Echo Upgrade to netherite tools.
+
+_Image_
+
+> Renewable: Yes
+> 
+> Stackable: Yes (64)
+> 
+> Tool: Axe
+
+## Obtaining
+### Crafting
+<table>
+  <thead>
+    <tr>
+      <th>Ingredient</th>
+      <th>Crafting Recipe</th>
+    </tr>
+  </thead>
+  <tbody>
+ </pre>
+      </td>
+      <td>
+<pre class="lang-python">
+Echo Shard +
+Any wooden planks
+</pre>
+      </td>
+    </tr>
+</pre>
+      </td>
+      <td>
+<pre class="lang-python">
+image
+</pre>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## Usage
+
+### Smithing
+
+An Echo table is used for upgrading Netherite tools to Echo Tools. The interface is accessed by pressing the use button on an Echo table.
+
+To work at an Echo table, the player must provide an Echo Upgrade in the left-most slot, a Netherite tool in the central slot, and an Echo Shard in the right-most slot.
+
+## History
+**1.0.0:** Added the Echo Table
