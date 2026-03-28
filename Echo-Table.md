@@ -32,7 +32,9 @@ Any wooden planks
       </td>
       <td>
 <pre class="lang-python">
-image
+
+<img width="409" height="215" alt="echo_table_craft" src="https://github.com/user-attachments/assets/ba73c618-b26c-43db-aa5e-fcc03a32bb30" />
+
 </pre>
       </td>
     </tr>
