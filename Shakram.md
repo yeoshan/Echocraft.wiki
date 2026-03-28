@@ -39,7 +39,7 @@ Iron Ingot
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="405" height="212" alt="shakram_craft" src="https://github.com/user-attachments/assets/fc6899b6-0b5d-407d-a14e-e6fdc3efdf05" />
 </pre>
       </td>
     </tr>
