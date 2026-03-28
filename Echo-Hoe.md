@@ -1,7 +1,7 @@
 # Echo Hoe
 An Echo Hoe is a late-game variant of Hoes obtained by upgrading a Netherite Hoe using an Echo Shard and an Echo Upgrade at an Echo table. It is used to till dirt-related blocks into farmland, and to break leaves, haybales, and sculk-related blocks faster. It is the highest tier of Hoe, having higher mining efficiency and durability than a Netherite Hoe.
 
-_image_
+<img width="300" height="300" alt="Echo_Hoe" src="https://github.com/user-attachments/assets/7ad1534f-d7ba-4f54-a162-3cf47d3c25ec" />
 
 > Rarity tier: rare
 > 
