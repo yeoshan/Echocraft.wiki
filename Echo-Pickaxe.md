@@ -41,7 +41,7 @@ Echo Upgrade
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="407" height="215" alt="echopick_craft" src="https://github.com/user-attachments/assets/6f1c4a8b-ab96-4719-8158-b70756cdbb72" />
 </pre>
       </td>
     </tr>
@@ -81,7 +81,7 @@ Broken Souls
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="406" height="159" alt="echopick_repair" src="https://github.com/user-attachments/assets/9dc17ff4-85ee-420b-81aa-f104dd491f69" />
 </pre>
       </td>
     </tr>
