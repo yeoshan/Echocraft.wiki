@@ -1,7 +1,7 @@
 # Shakram
 Shakram is a custom projectile weapon.
 
-_image_
+<img width="250" height="250" alt="Shakram" src="https://github.com/user-attachments/assets/bb009919-b787-4c93-8d64-1a2a34902d93" />
 
 > Rarity tier: Common
 > 
