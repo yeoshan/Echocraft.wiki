@@ -1,7 +1,7 @@
 # Warden Heart
 The Warden Heart is a custom end-game weapon dropped by the Warden. While worn as torso armour, they allow the player to shoot a sonic boom, just like the Warden.
 
-_image_
+
 
 > Rarity tier: epic
 > 
