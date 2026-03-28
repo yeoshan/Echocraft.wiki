@@ -1,7 +1,7 @@
 # Broken Souls
 Broken Souls is a custom item primarily used as a crafting material.
 
-<img width="300" height="300" alt="Soul_dust" src="https://github.com/user-attachments/assets/4e85122b-9f2f-4b2d-afa7-83e4810aad86" />
+<img width="250" height="250" alt="Broken_souls" src="https://github.com/user-attachments/assets/ba78e89c-cd12-4d10-a205-441e6cc0cdc8" />
 
 > Rarity tier: Common
 > 
@@ -36,8 +36,9 @@ Amethyst Shards
 </pre>
       </td>
       <td>
-<pre class="lang-python">
-Image
+<pre
+class="lang-python">
+<img width="407" height="215" alt="echoshard_craft" src="https://github.com/user-attachments/assets/fd90521b-c5af-4db1-85ee-0c4345062e83" />
 </pre>
       </td>
     </tr>
@@ -58,7 +59,7 @@ Iron Ingot
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="405" height="212" alt="shakram_craft" src="https://github.com/user-attachments/assets/d10799bc-9190-4133-aa7e-87f849a991d0" />
 </pre>
       </td>
     </tr>
@@ -89,7 +90,7 @@ Broken Souls
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="406" height="157" alt="echoaxe_repair" src="https://github.com/user-attachments/assets/7d348ec9-cbfd-4ae1-8f9b-5c5a6cce0a02" />
 </pre>
       </td>
     </tr>
