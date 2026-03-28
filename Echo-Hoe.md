@@ -1,0 +1,108 @@
+# Echo Hoe
+An Echo Hoe is a late-game variant of Hoes obtained by upgrading a Netherite Hoe using an Echo Shard and an Echo Upgrade at an Echo table. It is used to till dirt-related blocks into farmland, and to break leaves, haybales, and sculk-related blocks faster. It is the highest tier of Hoe, having higher mining efficiency and durability than a Netherite Hoe.
+
+_image_
+
+> Rarity tier: rare
+> 
+> Attack damage: 7
+> 
+> Durability: 2150
+> 
+> Enchantability: 15
+> 
+> Renewable: No
+> 
+> Stackable: No
+
+## Obraining
+### Upgrading
+Like other Netherite tools, a Netherite Hoe can be upgraded to an Echo Hoe, increasing its durability and attack damage, as well as granting resistance to fire and lava when dropped as an item.
+
+<table>
+  <thead>
+    <tr>
+      <th>Ingredient</th>
+      <th>Crafting recipe</th>
+    </tr>
+  </thead>
+  <tbody>
+ </pre>
+      </td>
+      <td>
+<pre class="lang-python">
+Netherite Hoe +
+Echo Shard +
+Echo Upgrade
+</pre>
+      </td>
+    </tr>
+</pre>
+      </td>
+      <td>
+<pre class="lang-python">
+Image
+</pre>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## Usage
+### Breaking
+Echo Hoes are used to harvest certain plant-based or organic blocks more quickly. All Hoe enchantments can be used on the Echo Hoe
+
+Hoes are used to turn dirt, grass blocks, and dirt paths into farmland. To till, press use on a grass or dirt block while holding a hoe. This does not work on mycelium or podzol. However, mycelium and podzol can first be converted to dirt paths with a shovel, then tilled into farmland with a hoe.
+
+Hoes can be used to convert coarse dirt into regular dirt by pressing use on the coarse dirt.
+
+Hoes can also be used on rooted dirt, which turns it into normal dirt, and yields a hanging roots item.
+
+Like other Echo Tools, the Echo Hoe doesn't lose durability when breaking blocks, but it does when dealing damage to entities.
+
+### Ability
+Breaking a sculk vein with an Echo Hoe drops Broken Souls, unless the hoe is enchanted with Silk Touch.
+
+### Repairing
+An Echo Hoe can be repaired in an anvil by adding Broken souls, with each soul restoring 10% of the durability.
+
+<table>
+  <thead>
+    <tr>
+      <th>Ingredient</th>
+      <th>Anvil recipe</th>
+    </tr>
+  </thead>
+  <tbody>
+ </pre>
+      </td>
+      <td>
+<pre class="lang-python">
+Echo Hoe +
+Broken Souls
+</pre>
+      </td>
+    </tr>
+</pre>
+      </td>
+      <td>
+<pre class="lang-python">
+Image
+</pre>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## History
+**1.0.0:** Added the Echo Hoe
+
+**1.1.0:** Echo Hoes are now fire-resistant
+
+Echo Hoes no longer lose durability when breaking blocks
+
+Changed the rarity from common to rare
+
+**1.1.1:** Echo Hoes no longer appear invisible when thrown in fire or lava
+
+**1.1.2:** Broken souls restore 10% of the durability
