@@ -14,7 +14,7 @@ Soul Dust is obtained when breaking Soul Sand or Soul Soil with an Echo Shovel.
 
 ## Usage
 ### Brewing ingredient
-Soul Dust is used to make the Potion of Ghost Step.
+Soul Dust is used to make the Potion of Ghost Step
 
 <table>
   <thead>
@@ -42,6 +42,7 @@ Image
       </td>
     </tr>
   </tbody>
+</table>
 
 ## History
 **1.0.0:** Added Soul Dust
