@@ -13,6 +13,9 @@ _image_
 > 
 > Stackable: Yes (16)
 
+## Obtaining
+The bottle of souls is obtainable by using a glass bottle on a sculk shrieker. This does not trigger the shrieker,
+
 ## Usage
 Drinking a Bottle of souls consumes the soul inside, giving back an empty bottle.
 
