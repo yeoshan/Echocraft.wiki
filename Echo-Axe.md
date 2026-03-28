@@ -1,7 +1,7 @@
 # Echo Axe
 An Echo Axe is a late-game variant of Axes obtained by upgrading a Netherite Axe using an Echo Shard and an Echo Upgrade at an Echo table. It is the highest tier of Axe, dealing more damage than a Netherite Axe and having higher durability. It can be used to strip logs and scrape copper-based blocks, and as a melee weapon that disables shields.
 
-_image_
+<img width="300" height="300" alt="Echo_Axe" src="https://github.com/user-attachments/assets/43b8d389-1812-47bb-8cb2-ad21b8f0280c" />
 
 > Rarity tier: rare
 > 
