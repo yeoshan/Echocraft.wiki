@@ -41,7 +41,7 @@ Echo Upgrade
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="408" height="214" alt="echohoe_craft" src="https://github.com/user-attachments/assets/6db7c50e-6003-4986-8ef0-a2400706a3a8" />
 </pre>
       </td>
     </tr>
@@ -87,7 +87,7 @@ Broken Souls
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="405" height="158" alt="echohoe_repair" src="https://github.com/user-attachments/assets/04c4fd7c-99f0-40a7-af69-23bad52a8fca" />
 </pre>
       </td>
     </tr>
