@@ -1,7 +1,7 @@
 # Echo Pickaxe
 An Echo Pickaxe is a late-game variant of Pickaxe obtained by upgrading a Netherite Pickaxe using an Echo Shard and an Echo Upgrade at an Echo table. It is the highest tier of Pickaxe, mining faster than a Netherite Pickaxe and having higher durability.
 
-_image_
+<img width="300" height="300" alt="Echo_Pickaxe" src="https://github.com/user-attachments/assets/972c17f6-c06d-4605-b766-7a09952c0daa" />
 
 > Rarity tier: rare
 > 
