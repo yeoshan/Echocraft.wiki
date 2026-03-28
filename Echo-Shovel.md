@@ -1,7 +1,7 @@
 # Echo Shovel
 An Echo Shovel is a late-game variant of Shovels obtained by upgrading a Netherite Shovel using an Echo Shard and an Echo Upgrade at an Echo table. It is used to break dirt, sand, gravel and other related blocks faster, to create dirt paths from dirt-related blocks, and to extinguish campfires. It is the highest tier of shovel, having higher mining efficiency and durability than a Netherite shovel.
 
-_image_
+<img width="300" height="300" alt="Echo_Shovel" src="https://github.com/user-attachments/assets/9aa72ab0-548d-47ef-9e05-3aa45af2d351" />
 
 > Rarity tier: rare
 > 
