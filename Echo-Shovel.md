@@ -41,7 +41,7 @@ Echo Upgrade
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="406" height="212" alt="echoshovel_craft" src="https://github.com/user-attachments/assets/e4c31305-1566-431e-bf85-48c5302112bc" />
 </pre>
       </td>
     </tr>
@@ -85,7 +85,7 @@ Broken Souls
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="406" height="159" alt="echoshovel_repair" src="https://github.com/user-attachments/assets/5035ccfb-630f-44ae-a5c9-eb3d2665384c" />
 </pre>
       </td>
     </tr>
