@@ -37,7 +37,7 @@ Awkward Potion
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="256" height="256" alt="ghoststep_brew" src="https://github.com/user-attachments/assets/cd3f428f-1f4e-44ed-81ca-8d370e2ecbb5" />
 </pre>
       </td>
     </tr>
