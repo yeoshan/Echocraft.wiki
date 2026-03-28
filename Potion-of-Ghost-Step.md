@@ -1,7 +1,7 @@
 # Potion of Ghost Step
 The Potion of Ghost Step is a custom potion that gives invisibility, speed and regeneration when used.
 
-_image_
+<img width="250" height="250" alt="Potion_GhostStep" src="https://github.com/user-attachments/assets/8215d624-c923-4276-8805-edf9f9cd24a6" />
 
 > Rarity tier: Common
 > 
