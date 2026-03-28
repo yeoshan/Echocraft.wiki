@@ -1,0 +1,185 @@
+## Legend
+
+🟢Resolved
+
+🟡In progress
+
+🔴Not resolved
+
+***
+
+### ID: BUG-001
+
+**Name:** Soul dust not dropping
+
+**Version:** 1.0.0
+
+**Description:** Soul Dust doesn't drop when breaking Soul Sand or Soul Soil
+
+**Steps to Reproduce:** Break Soul Sand or Soul Soil with the Echo Shovel
+
+**Expected Result:** Soul dust should drop 15% of the time
+
+**Actual Result:** only the original block is dropping
+
+**Status:** 🟢Resolved
+
+**Fixed in:** v1.1.0
+
+***
+
+### ID: BUG-002
+
+**Name:** Broken souls randomly dropping
+
+**Version:** 1.0.0
+
+**Description:** Broken souls drop randomly when breaking any blocks
+
+**Steps to Reproduce:** Break any block with any tools
+
+**Expected Result:** Broken souls should only drop when breaking sculk veins with an Echo Shovel
+
+**Status:** 🟢Resolved
+
+**Fixed in:** v1.1.0
+
+***
+
+### ID: BUG-003
+
+**Name:** Echo tools cannot be repaired
+
+**Version:** 1.0.0
+
+**Description:** Echo tools cannot be repaired with Broken souls in an Anvil
+
+**Steps to Reproduce:** Put any echo tools in an anvil on the first slot and put a broken soul in the second
+
+**Expected Result:** The tools should be able to be repaired
+
+**Actual Result:** The tools cannot be repaired
+
+**Status:** 🟢Resolved
+
+**Fixed in:** v.1.1.0
+
+***
+
+### ID: BUG-004
+
+**Name:** Unbreaking doesn't work on Echo Tools
+
+**Version:** v1.0.0 - v1.1.0 - v1.1.1 - v1.1.2 - v1.1.3
+
+**Description:** Unbreaking doesn't slow down the durability loss of any echo tools
+
+**Steps to Reproduce:** Apply unbreaking to any Echo Tools
+
+**Expected Result:** Unbreaking should be applied when using the tools
+
+**Actual Result:** Unbreaking isn't taken into consideration when losing durability
+
+**Status:** 🔴Not resolved
+
+**Fixed in:** -
+
+**Notes:** As a temporary solution, durability loss has been removed when breaking blocks
+
+***
+
+### ID:  BUG-005
+
+**Name:** Echo tools craft doesn't keep enchantment
+
+**Version:** v1.0.0 - v1.1.0 - v1.1.1 - v1.1.2 - v1.1.3
+
+**Description:** When upgrading to Echo, tools don't keep data such as enchantment, durability and custom names. The game treat is like a crafting recipe from a crafting table instead of an upgrade from a smithing table
+
+**Expected Result:** item data should be kept
+
+**Actual Result:** item data are not kept
+
+**Status:** 🔴Not resolved
+
+**Fixed in:** -
+
+**Notes:** I have no idea how to do this
+
+***
+
+### ID: BUG-006
+
+**Name:** Echo tools are invisible
+
+**Version:** v1.1.0
+
+**Description:** Echo tools aren't visible anymore
+
+**Status:** 🟢Resolved
+
+**Fixed in:** v1.1.1
+
+***
+
+### ID: BUG-007
+
+**Name:** Every projectile acts like Shakram
+
+**Version:** v1.1.0 - v1.1.1
+
+**Description:** When thrown at an entity, every projectile plays the sound of the warden death sound associated with hitting an entity with a sharam and spawns the hit shakram particles
+
+**Status:** 🟢Resolved
+
+**Fixed in:** v1.1.2
+
+***
+
+### ID: BUG-008
+
+**Name:** The Echo sword doesn't look like a tool when held
+
+**Version:** v1.1.1
+
+**Description:** When held in hand, the echo sword looks like a normal item instead of a tool in third person
+
+**Expected Result:** The echo sword is supposed to have the hand-equipped visual
+
+**Actual Result:** The echo sword doesn't have the hand-equipped visual
+
+**Status:** 🟢 Resolved
+
+**Fixed in:** 1.1.2
+
+***
+
+### ID: BUG-009
+
+**Name:** Lightning ability of the echo sword doesn't work
+
+**Version:** 1.1.1
+
+**Description:** The lightning ability of the echo sword doesn't work anymore
+
+**Expected Result:** Lightning should strike at the entity the player is looking at
+
+**Actual Result:** nothing is happening
+
+**Status:** 🟢Resolved
+
+**Fixed in:** v1.1.2
+
+***
+
+### ID: BUG-010
+
+**Name:** Broken souls only restore 10 durability points
+
+**Version:** v.1.1.0 - v1.1.1
+
+**Description:** Broken souls restores 10 durability points instead of 10%
+
+**Status:** 🟢resolved
+
+**Fixed in:** v1.1.2
