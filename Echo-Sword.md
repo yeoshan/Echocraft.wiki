@@ -41,7 +41,7 @@ Echo Upgrade
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="404" height="212" alt="echosword_craft" src="https://github.com/user-attachments/assets/6fb8748e-b86b-42da-8882-4eb088262dec" />
 </pre>
       </td>
     </tr>
@@ -83,7 +83,7 @@ Broken Souls
       </td>
       <td>
 <pre class="lang-python">
-Image
+<img width="408" height="157" alt="echosword_repair" src="https://github.com/user-attachments/assets/5fa9a837-56fc-4ba8-814b-b26cb355e08d" />
 </pre>
       </td>
     </tr>
