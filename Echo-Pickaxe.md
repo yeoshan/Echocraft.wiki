@@ -1,5 +1,5 @@
 # Echo Pickaxe
-An Echo Pickaxe is a late-game variant of Pickaxe obtained by upgrading a Netherite Pickaxe using an Echo Shard and an Echo Upgrade at an Echo table. It is the highest tier of Pickaxe, mining faster than a Netherite Pickaxe and having higher durability.
+An Echo Pickaxe is a late-game variant of Pickaxe obtained by upgrading a Netherite Pickaxe using an Echo Shard and an [Echo Upgrade](https://github.com/yeoshan/Echocraft/wiki/Echo-Upgrade) at an [Echo table](https://github.com/yeoshan/Echocraft/wiki/Echo-Table). It is the highest tier of Pickaxe, mining faster than a Netherite Pickaxe and having higher durability.
 
 <img width="200" height="200" alt="echopickaxe" src="https://github.com/user-attachments/assets/6f35153f-6d11-445f-a8e5-74dc59346e22" />
 
@@ -58,7 +58,7 @@ Like other Echo Tools, the Echo Pickaxe doesn't lose durability when breaking bl
 When holding the Echo Pickaxe, the player is granted 30 seconds of Night Vision.
 
 ### Repairing
-An Echo Pickaxe can be repaired in an anvil by adding Broken souls, with each soul restoring 10% of the durability.
+An Echo Pickaxe can be repaired in an anvil by adding [Broken souls](https://github.com/yeoshan/Echocraft/wiki/Broken-Souls), with each soul restoring 10% of the durability.
 
 <table>
   <thead>
@@ -101,4 +101,4 @@ Changed the rarity from common to rare
 
 **1.1.1:** Echo Pickaxe no longer appears invisible when thrown in fire or lava
 
-**1.1.2:** Broken souls restore 10% of the durability
+**1.1.2:** [Broken souls](https://github.com/yeoshan/Echocraft/wiki/Broken-Souls) restore 10% of the durability
