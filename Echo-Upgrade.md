@@ -4,7 +4,7 @@ used in the Echo Table to upgrade tools from
 netherite to Echo. It is consumed when used,
 but can be duplicated like a netherite upgrade.
 
-<img width="300" height="300" alt="Echo_Upgrade" src="https://github.com/user-attachments/assets/fa27f3e6-95c1-447c-8eef-a74eb25582ed" />
+<img width="200" height="200" alt="Echo_Upgrade" src="https://github.com/user-attachments/assets/7117d017-0efd-4c8c-98d9-4f81f0eb4c22" />
 
 > Rarity tier: Uncommon
 > 
