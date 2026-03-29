@@ -1,5 +1,5 @@
 # Echo Sword
-An Echo sword is a late-game variant of swords, obtained by upgrading a Netherite sword using an Echo Shard and an Echo Upgrade at an Echo table. It is the highest-tier of sword, dealing more damage than a Netherite sword and having higher durability.
+An Echo sword is a late-game variant of swords, obtained by upgrading a Netherite sword using an Echo Shard and an [Echo Upgrade](https://github.com/yeoshan/Echocraft/wiki/Echo-Upgrade) at an [Echo table](https://github.com/yeoshan/Echocraft/wiki/Echo-Table). It is the highest-tier of sword, dealing more damage than a Netherite sword and having higher durability.
 
 <img width="200" height="200" alt="echosword" src="https://github.com/user-attachments/assets/03089529-a6f6-498c-a314-c4b83e8d741e" />
 
@@ -60,7 +60,7 @@ The Echo Sword deals 9 attack damage to entities and can be enchanted to deal mo
 With the use button, players can strike lightning at the entities they are looking at with a 5-second cooldown.
 
 ### Repairing
-An Echo sword can be repaired in an anvil by adding Broken souls, with each soul restoring 10% of the durability.
+An Echo sword can be repaired in an anvil by adding [Broken souls](https://github.com/yeoshan/Echocraft/wiki/Broken-Souls), with each soul restoring 10% of the durability.
 
 <table>
   <thead>
@@ -103,4 +103,4 @@ Changed the rarity from common to rare
 
 **1.1.1:** Echo Sword no longer appears invisible when thrown in fire or lava
 
-**1.1.2:** Broken souls restore 10% of the durability
+**1.1.2:** [Broken souls](https://github.com/yeoshan/Echocraft/wiki/Broken-Souls) restore 10% of the durability
