@@ -3,7 +3,9 @@ The Warden Heart is a custom end-game weapon dropped by the Warden. While worn a
 
 <img width="426" height="209" alt="wardenheart_armor" src="https://github.com/user-attachments/assets/318c7115-3440-4ce0-8e40-f5e5e919461c" />
 
-Warden Heart when worn as armour.
+_Warden Heart, when worn as armour._
+
+<img width="100" height="100" alt="Warden_Heart" src="https://github.com/user-attachments/assets/0c516484-7ec7-4f84-aba8-8601f108b5ad" />
 
 > Rarity tier: epic
 > 
