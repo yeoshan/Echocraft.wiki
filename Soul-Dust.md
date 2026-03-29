@@ -10,7 +10,7 @@ Soul Dust is a custom item primarily used as a crafting ingredient.
 > Stackable: Yes (64)
 
 ## Obtaining
-Soul Dust is obtained when breaking Soul Sand or Soul Soil with an Echo Shovel.
+Soul Dust is obtained when breaking Soul Sand or Soul Soil with an [Echo Shovel](https://github.com/yeoshan/Echocraft/wiki/Echo-Shovel).
 
 ## Usage
 ### Brewing ingredient
