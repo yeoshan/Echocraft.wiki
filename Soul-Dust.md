@@ -1,7 +1,7 @@
 # Soul Dust
 Soul Dust is a custom item primarily used as a crafting ingredient.
 
-<img width="250" height="250" alt="Soul_dust" src="https://github.com/user-attachments/assets/839708fd-8510-402c-90f4-0942c06fb6b0" />
+<img width="200" height="200" alt="Soul_dust" src="https://github.com/user-attachments/assets/92a7fc2a-9a00-48a8-8c7a-dce826bd0d3c" />
 
 > Rarity tier: Common
 > 
