@@ -1,7 +1,7 @@
 # Broken Souls
 Broken Souls is a custom item primarily used as a crafting material.
 
-<img width="250" height="250" alt="brokensouls" src="https://github.com/user-attachments/assets/1477c834-1566-4500-ba46-9323c54fe1ee" />
+<img width="200" height="200" alt="brokensouls" src="https://github.com/user-attachments/assets/1477c834-1566-4500-ba46-9323c54fe1ee" />
 
 > Rarity tier: Common
 > 
