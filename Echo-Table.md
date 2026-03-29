@@ -1,7 +1,7 @@
 # Echo Table
 An Echo table is a custom utility block used to apply the Echo Upgrade to netherite tools.
 
-_Image_
+<img width="286" height="286" alt="echo_table" src="https://github.com/user-attachments/assets/4af0fb60-13f7-4885-9788-2e3b2a7a51af" />
 
 > Renewable: Yes
 > 
