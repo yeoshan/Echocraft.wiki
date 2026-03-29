@@ -1,7 +1,7 @@
 # Bottle of Souls
 The Bottle of Souls is a custom consumable drink item used to charge the Warden Heart.
 
-_image_
+<img width="244" height="244" alt="soulbottle_v1" src="https://github.com/user-attachments/assets/56900dfc-5b53-456b-8107-f2bf7b3136e9" />
 
 > rarity tier: Common
 > 
