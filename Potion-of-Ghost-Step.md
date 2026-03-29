@@ -12,9 +12,9 @@ The Potion of Ghost Step is a custom potion that gives invisibility, speed and r
 > Stackable: No
 
 ## Obtaining
+### Brewing
 The Potion of Ghost Step is obtained by adding [Soul Dust](https://github.com/yeoshan/Echocraft/wiki/Soul-Dust) to an Awkward Potion in a brewing stand.
 
-### Brewing
 <table>
   <thead>
     <tr>
