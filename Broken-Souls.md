@@ -10,11 +10,11 @@ Broken Souls is a custom item primarily used as a crafting material.
 > Stackable: Yes (64)
 
 ## Obtaining
-Broken Souls are obtained when breaking sculk veins with an Echo Hoe.
+Broken Souls are obtained when breaking sculk veins with an [Echo Hoe](https://github.com/yeoshan/Echocraft/wiki/Echo-Hoe).
 
 ## Usage
 ### Crafting ingredient
-Broken souls can be used to craft echo shards and Shakrams.
+Broken souls can be used to craft echo shards and [Shakrams](https://github.com/yeoshan/Echocraft/wiki/Shakram).
 
 <table>
   <thead>
@@ -100,4 +100,4 @@ Broken Souls
 ## History
 **1.0.0:** Added Broken Souls
 
-**1.1.0:** Broken Souls are now used to craft Shakrams
+**1.1.0:** Broken Souls are now used to craft [Shakrams](https://github.com/yeoshan/Echocraft/wiki/Shakram)
