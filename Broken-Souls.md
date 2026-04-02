@@ -13,7 +13,7 @@ Broken Souls are obtained when breaking sculk veins with an [Echo Hoe](https://g
 
 ## Usage
 ### Crafting ingredient
-Broken souls can be used to craft echo shards and [Shakrams](https://github.com/yeoshan/Echocraft/wiki/Shakram).
+Broken souls can be used to craft echo shards and [Chakrams](https://github.com/yeoshan/Echocraft/wiki/Chakram).
 
 <table>
   <thead>
@@ -58,7 +58,7 @@ Iron Ingot
       </td>
       <td>
 <pre class="lang-python">
-<img width="405" height="212" alt="shakram_craft" src="https://github.com/user-attachments/assets/d10799bc-9190-4133-aa7e-87f849a991d0" />
+<img width="405" height="212" alt="chakram_craft" src="https://github.com/user-attachments/assets/d10799bc-9190-4133-aa7e-87f849a991d0" />
 </pre>
       </td>
     </tr>
@@ -99,4 +99,4 @@ Broken Souls
 ## History
 **1.0.0:** Added Broken Souls
 
-**1.1.0:** Broken Souls are now used to craft [Shakrams](https://github.com/yeoshan/Echocraft/wiki/Shakram)
+**1.1.0:** Broken Souls are now used to craft [Chakrams](https://github.com/yeoshan/Echocraft/wiki/Chakram)
