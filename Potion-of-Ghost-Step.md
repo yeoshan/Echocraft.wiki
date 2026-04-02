@@ -45,12 +45,6 @@ Awkward Potion
 </table>
 
 <table>
-  <thead>
-    <tr>
-      <th>Ingerdient</th>
-      <th>brewing recipe</th>
-    </tr>
-  </thead>
   <tbody>
  </pre>
       </td>
