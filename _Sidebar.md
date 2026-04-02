@@ -20,5 +20,5 @@
 * [Echo Hoe](https://github.com/yeoshan/Echocraft/wiki/Echo-Hoe)
 
 ### Other Tools and Weapons
-* [Shakram](https://github.com/yeoshan/Echocraft/wiki/Shakram)
+* [Chakram](https://github.com/yeoshan/Echocraft/wiki/chakram)
 * [Warden Heart](https://github.com/yeoshan/Echocraft/wiki/Warden-Heart)
