@@ -1,4 +1,3 @@
-# Echo Upgrade
 An Echo upgrade is a type of smithing template used in the [Echo table](https://github.com/yeoshan/Echocraft/wiki/Echo-Table) to upgrade tools from netherite to Echo. It is consumed when used, but can be duplicated like a netherite upgrade.
 
 <img width="200" height="200" alt="Echo_Upgrade" src="https://github.com/user-attachments/assets/7117d017-0efd-4c8c-98d9-4f81f0eb4c22" />
@@ -102,4 +101,5 @@ Echo Upgrade
 
 ## History
 **1.0.0:** Added the Echo Upgrade
+
 **1.1.2:** Changed the spawn rate from 4% to 3%
