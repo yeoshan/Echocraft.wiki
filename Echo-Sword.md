@@ -1,4 +1,3 @@
-# Echo Sword
 An Echo sword is a late-game variant of swords, obtained by upgrading a Netherite sword using an Echo Shard and an [Echo Upgrade](https://github.com/yeoshan/Echocraft/wiki/Echo-Upgrade) at an [Echo table](https://github.com/yeoshan/Echocraft/wiki/Echo-Table). It is the highest-tier of sword, dealing more damage than a Netherite sword and having higher durability.
 
 <img width="200" height="200" alt="echosword" src="https://github.com/user-attachments/assets/03089529-a6f6-498c-a314-c4b83e8d741e" />
