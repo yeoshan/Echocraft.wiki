@@ -1,4 +1,3 @@
-# Echo Table
 An Echo table is a custom utility block used to apply the [Echo Upgrade](https://github.com/yeoshan/Echocraft/wiki/Echo-Upgrade) to netherite tools.
 
 <img width="250" height="250" alt="echo_table" src="https://github.com/user-attachments/assets/4af0fb60-13f7-4885-9788-2e3b2a7a51af" />
