@@ -1,7 +1,6 @@
-# Bottle of Souls
 The Bottle of Souls is a custom consumable drink item used to charge the [Warden Heart](https://github.com/yeoshan/Echocraft/wiki/Warden-Heart).
 
-<img width="200" height="200" alt="soulbottle_v1" src="https://github.com/user-attachments/assets/56900dfc-5b53-456b-8107-f2bf7b3136e9" />
+<img width="200" height="200" alt="Soul_Bottle" src="https://github.com/user-attachments/assets/d5deec69-aaf7-472f-a72b-c67ee7e7a39d" />
 
 > rarity tier: Common
 > 
@@ -23,3 +22,5 @@ Players can only consume one soul at a time. Drinking multiple bottles won't do 
 
 ## History
 **1.0.0:** Added the Bottle of Souls
+
+**1.2.0:** Changed the texture of the Bottle of Souls
