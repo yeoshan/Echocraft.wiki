@@ -1,7 +1,6 @@
-# Shakram
-Shakram is a custom projectile weapon.
+Chakram is a custom projectile weapon.
 
-<img width="200" height="200" alt="Shakram" src="https://github.com/user-attachments/assets/8fc08f43-e794-4a7e-8884-e332c5eac7f0" />
+<img width="200" height="200" alt="chakram" src="https://github.com/user-attachments/assets/8fc08f43-e794-4a7e-8884-e332c5eac7f0" />
 
 > Rarity tier: Common
 > 
@@ -39,7 +38,7 @@ Iron Ingot
       </td>
       <td>
 <pre class="lang-python">
-<img width="405" height="212" alt="shakram_craft" src="https://github.com/user-attachments/assets/fc6899b6-0b5d-407d-a14e-e6fdc3efdf05" />
+<img width="405" height="212" alt="chakram_craft" src="https://github.com/user-attachments/assets/fc6899b6-0b5d-407d-a14e-e6fdc3efdf05" />
 </pre>
       </td>
     </tr>
@@ -47,10 +46,10 @@ Iron Ingot
 </table>
 
 ## Weapon
-The shakram deals 5 attack damage to the hit entity with a 1.2-second cooldown.
+The chakram deals 5 attack damage to the hit entity with a 1.2-second cooldown.
 Blue fire particles spawn around the hit entity and give blindness for 15 seconds
 
 ## History
-**1.1.0:** Added the Shakram
+**1.1.0:** Added the Chakram
 
-**1.1.2:** Shakram gives blindness for 15 seconds to the hot entity
+**1.1.2:** Chakram gives blindness for 15 seconds to the hot entity
