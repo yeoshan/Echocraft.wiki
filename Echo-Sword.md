@@ -15,7 +15,7 @@ An Echo sword is a late-game variant of swords, obtained by upgrading a Netherit
 > 
 > Stackable: No
 
-## Obraining
+## Obtaining
 ### Upgrading
 Like other Netherite tools, a Netherite sword can be upgraded to an Echo sword, increasing its durability and attack damage, as well as granting resistance to fire and lava when dropped as an item.
 
