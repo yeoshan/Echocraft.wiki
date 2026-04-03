@@ -1,4 +1,4 @@
-A netherite spear is a late-game variant of spear obtained by upgrading a Netherite spear using an Echo Shard and an [Echo Upgrade](https://github.com/yeoshan/Echocraft/wiki/Echo-Upgrade) at an [Echo table](https://github.com/yeoshan/Echocraft/wiki/Echo-Table). It can be used to perform slow jab attacks or held forward to deal increasing damage based on how quickly the wielder is moving. It is the highest tier of spear, dealing more damage and having higher durability than a Netherite Spear, at the cost of lower attack speed.
+An Echo Spear is a late-game variant of spear obtained by upgrading a Netherite spear using an Echo Shard and an [Echo Upgrade](https://github.com/yeoshan/Echocraft/wiki/Echo-Upgrade) at an [Echo table](https://github.com/yeoshan/Echocraft/wiki/Echo-Table). It can be used to perform slow jab attacks or held forward to deal increasing damage based on how quickly the wielder is moving. It is the highest tier of spear, dealing more damage and having higher durability than a Netherite Spear, at the cost of lower attack speed.
 
 <img width="250" height="250" alt="echo_spear_att" src="https://github.com/user-attachments/assets/a7de3b82-61df-4d5b-af08-9a750a30f308" />
 
@@ -27,7 +27,7 @@ _Held Echo Spear_
 ## Obtaining
 ### Upgrading
 
-Like other Netherite tools, a Netherite spear can be upgraded to an Echo Spear, increasing its durability and attack damage, as well as granting resistance to fire and lava when dropped as an item.
+Like other Netherite tools, a Netherite Spear can be upgraded to an Echo Spear, increasing its durability and attack damage, as well as granting resistance to fire and lava when dropped as an item.
 
 <table>
   <thead>
@@ -63,7 +63,7 @@ Echo Upgrade
 
 **Jab attack**
 
-A netherite spear can be used while standing on the ground to perform a jab attack, dealing damage, and afterwards entering a recharge cooldown. The Jab attack has a Life Steal ability. This means that the user will gain the health that the target lost.
+An Echo Spear can be used while standing on the ground to perform a jab attack, dealing damage, and afterwards entering a recharge cooldown. The Jab attack has a Life Steal ability. This means that the user will gain the health that the target lost.
 
 **Charge attack**
 
@@ -101,4 +101,4 @@ Broken Souls
 </table>
 
 ## History
-**1.2.0**: Added the Echo Spear
+**1.2.0:** Added the Echo Spear
