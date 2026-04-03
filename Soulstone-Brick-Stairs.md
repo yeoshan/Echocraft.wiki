@@ -1,4 +1,4 @@
-Soulstone Brick stairs are a decorative stairs variant of [Soulstone Bricks](https://github.com/yeoshan/Echocraft/wiki/Soulstone-bricks) used for building.
+Soulstone Brick Stairs are a decorative stairs variant of [Soulstone Bricks](https://github.com/yeoshan/Echocraft/wiki/Soulstone-bricks) used for building.
 
 <img width="250" height="250" alt="soulstone_brick_stairs" src="https://github.com/user-attachments/assets/79095fbc-a674-42ce-89c9-5388d13ed293" />
 
