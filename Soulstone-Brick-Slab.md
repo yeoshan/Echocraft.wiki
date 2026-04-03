@@ -1,4 +1,4 @@
-A Soulstone Brick slab is a decorative slab variant of [Soulstone Bricks](https://github.com/yeoshan/Echocraft/wiki/Soulstone-bricks) that does not generate naturally and is used for building.
+A Soulstone Brick Slab is a decorative slab variant of [Soulstone Bricks](https://github.com/yeoshan/Echocraft/wiki/Soulstone-bricks) that does not generate naturally and is used for building.
 
 <img width="250" height="250" alt="soulstone_brick_slab" src="https://github.com/user-attachments/assets/f7598a4a-6d0d-43e7-bc1a-713a23c73308" />
 
