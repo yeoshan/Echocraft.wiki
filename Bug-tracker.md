@@ -70,7 +70,7 @@
 
 **Name:** Unbreaking doesn't work on Echo Tools
 
-**Version:** v1.0.0 - v1.1.0 - v1.1.1 - v1.1.2 - v1.1.3
+**Version:** v1.0.0 - v1.1.0 - v1.1.1 - v1.1.2 - v1.1.3 - 1.2.0
 
 **Description:** Unbreaking doesn't slow down the durability loss of any echo tools
 
@@ -92,7 +92,7 @@
 
 **Name:** Echo tools craft doesn't keep enchantment
 
-**Version:** v1.0.0 - v1.1.0 - v1.1.1 - v1.1.2 - v1.1.3
+**Version:** v1.0.0 - v1.1.0 - v1.1.1 - v1.1.2 - v1.1.3 - 1.2.0
 
 **Description:** When upgrading to Echo, tools don't keep data such as enchantment, durability and custom names. The game treat is like a crafting recipe from a crafting table instead of an upgrade from a smithing table
 
