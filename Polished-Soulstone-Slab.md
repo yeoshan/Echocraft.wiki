@@ -1,4 +1,4 @@
-A Polished Soulstone slab is a decorative slab variant of [Polished Soulstone](https://github.com/yeoshan/Echocraft/wiki/Polished-Soulstone) that does not generate naturally and is used for building.
+A Polished Soulstone Slab is a decorative slab variant of [Polished Soulstone](https://github.com/yeoshan/Echocraft/wiki/Polished-Soulstone) that does not generate naturally and is used for building.
 
 <img width="250" height="250" alt="polished_soulstone_slab" src="https://github.com/user-attachments/assets/682594ef-4217-4d65-8fd6-c6cf73111652" />
 
