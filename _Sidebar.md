@@ -4,6 +4,17 @@
 
 ### Blocks
 * [Echo table](https://github.com/yeoshan/Echocraft/wiki/Echo-Table)
+* [Soulstone](https://github.com/yeoshan/Echocraft/wiki/Soulstone)
+* [Soulstone Stairs](https://github.com/yeoshan/Echocraft/wiki/Soulstone-Stairs)
+* [Soulstone Slab](https://github.com/yeoshan/Echocraft/wiki/Soulstone-Slab)
+* [Polished Soulstone](https://github.com/yeoshan/Echocraft/wiki/Polished-Soulstone)
+* [Polished Soulstone Stairs](https://github.com/yeoshan/Echocraft/wiki/Polished-Soulstone-Stairs)
+* [Polished Soulstone Slab](https://github.com/yeoshan/Echocraft/wiki/Polished-Soulstone-Slab)
+* [Soulstone Bricks](https://github.com/yeoshan/Echocraft/wiki/Soulstone-bricks)
+* [Soulstone Brick Stairs](https://github.com/yeoshan/Echocraft/wiki/Soulstone-Brick-Stairs)
+* [Soulstone Brick Slab](https://github.com/yeoshan/Echocraft/wiki/Soulstone-Brick-Slab)
+* [Cracked Soulstone Bricks](https://github.com/yeoshan/Echocraft/wiki/Cracked-Soulstone-Bricks)
+* [Chiseled Soulstone](https://github.com/yeoshan/Echocraft/wiki/Chiseled-Soulstone)
 
 ### Items
 * [Echo Upgrade](https://github.com/yeoshan/Echocraft/wiki/Echo-Upgrade)
@@ -14,6 +25,7 @@
 
 ### Echo Tools
 * [Echo Sword](https://github.com/yeoshan/Echocraft/wiki/Echo-Sword)
+* [Echo Spear](https://github.com/yeoshan/Echocraft/wiki/Echo-Spear)
 * [Echo Axe](https://github.com/yeoshan/Echocraft/wiki/Echo-Axe)
 * [Echo Pickaxe](https://github.com/yeoshan/Echocraft/wiki/Echo-Pickaxe)
 * [Echo Shovel](https://github.com/yeoshan/Echocraft/wiki/Echo-Shovel)
@@ -22,3 +34,4 @@
 ### Other Tools and Weapons
 * [Chakram](https://github.com/yeoshan/Echocraft/wiki/chakram)
 * [Warden Heart](https://github.com/yeoshan/Echocraft/wiki/Warden-Heart)
+* [Echo Shield](https://github.com/yeoshan/Echocraft/wiki/Echo-Shield)
