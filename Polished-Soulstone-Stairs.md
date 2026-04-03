@@ -1,4 +1,4 @@
-polished Soulstone stairs are a decorative stairs variant of[ Polished Soulstone](https://github.com/yeoshan/Echocraft/wiki/Polished-Soulstone) used for building.
+Polished Soulstone Stairs are a decorative stairs variant of[ Polished Soulstone](https://github.com/yeoshan/Echocraft/wiki/Polished-Soulstone) used for building.
 
 <img width="250" height="250" alt="polished_soulstone_stairs" src="https://github.com/user-attachments/assets/b3ee729c-6a99-448c-8cb7-cd869dbd24f8" />
 
