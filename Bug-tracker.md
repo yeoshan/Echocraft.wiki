@@ -218,7 +218,7 @@
 
 ### ID: BUG-013
 
-**Name:** Soulstone blocks stairs don' corner
+**Name:** Soulstone blocks stairs don't corner
 
 **Version:** 1.2.0
 
