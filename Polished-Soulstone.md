@@ -10,7 +10,7 @@ Polished Soulstone is the polished version of [Soulstone](https://github.com/yeo
 
 ## Obtaining
 ### Breaking
-Polishde Soulstone drops as an item if mined by any pickaxe. If mined without a pickaxe, it drops nothing.
+Polished Soulstone drops as an item if mined by any pickaxe. If mined without a pickaxe, it drops nothing.
 
 _Breaking time_
 
