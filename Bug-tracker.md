@@ -183,3 +183,49 @@
 **Status:** 🟢resolved
 
 **Fixed in:** v1.1.2
+
+***
+
+### ID: BUG-011
+
+**Name:** Sonic boom animation broken in first person
+
+**Version:** 1.2.0
+
+**Description:** When shooting a sonic boom with the Warden Heart, the animation in first person is broken and just sends the arm flying in the air
+
+**Status:** 🔴 Not resolved
+
+***
+
+### ID: BUG-012
+
+**Name:** There is no Echo Shield blocking animation in third person
+
+**Version:** 1.2.0
+
+**Description:** When using the Echo Shield, there is no blocking animation when viewed in third person
+
+**Expected Result:** There should be a blocking animation
+
+**Actual Result:** There is not
+
+**Status:** 🔴 Not resovled
+
+**Notes:** I don't understand animation controllers please help me
+
+***
+
+### ID: BUG-013
+
+**Name:** Soulstone blocks stairs don' corner
+
+**Version:** 1.2.0
+
+**Description:** When placing any stairs next to any soulstone stairs in a different direction, the stairs don't change geometry to connect with the stairs
+
+**Expected Result:** The stairs should connect
+
+**Actual Result:** They do not
+
+**Status:** 🔴 Not resovled
