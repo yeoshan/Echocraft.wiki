@@ -10,7 +10,7 @@ A Soulstone slab is a decorative slab variant of [Soulstone ](https://github.com
 
 ## Obtaining
 ### Breaking
-Soulstone drops as an item if mined by any pickaxe. If mined without a pickaxe, it drops nothing.
+Soulstone Slab drops as an item if mined by any pickaxe. If mined without a pickaxe, it drops nothing.
 
 _Breaking time_
 
