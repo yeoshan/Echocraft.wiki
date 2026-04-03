@@ -1,4 +1,4 @@
-A Soulstone slab is a decorative slab variant of [Soulstone ](https://github.com/yeoshan/Echocraft/wiki/Soulstone) that does not generate naturally and is used for building.
+A Soulstone slab is a decorative slab variant of [Soulstone](https://github.com/yeoshan/Echocraft/wiki/Soulstone) that does not generate naturally and is used for building.
 
 <img width="250" height="250" alt="soulstone_slab" src="https://github.com/user-attachments/assets/f1acc0a7-134b-4cdb-8224-3eee8364023f" />
 
