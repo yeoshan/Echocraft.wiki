@@ -194,7 +194,7 @@
 
 **Description:** When shooting a sonic boom with the Warden Heart, the animation in first person is broken and just sends the arm flying in the air
 
-**Status:** 🔴 Not resolved
+**Status:** 🟡 In progress
 
 ***
 
@@ -210,9 +210,7 @@
 
 **Actual Result:** There is not
 
-**Status:** 🔴 Not resovled
-
-**Notes:** I don't understand animation controllers please help me
+**Status:** 🟢 Resolved - Will be added to 1.2.1
 
 ***
 
