@@ -227,3 +227,21 @@
 **Actual Result:** They do not
 
 **Status:** 🔴 Not resovled
+
+***
+
+### BUG-014
+
+**Name:** The Echo Spear has trident's enchantments
+
+**Version:** 1.2.0
+
+**Description:** The Echo Spear can only be enchanted with unbreaking, mending, riptide, loyalty, channeling, impaling and curse of vanishing when using the enchantment table or an anvil with enchanted books
+
+**Expected result:** The spear should be able to be enchanted with sharpness, smite, bane of arthropods, looting, knockback, fire aspect, lunge, unbreaking, mending and curse of vanishing only
+
+**Actual result:** The enchantments don't appear in the enchantment table and cannot be applied in an Anvil
+
+**Status:** 🔴 Not resolved
+
+**Notes:** I think this is a Minecraft bug. I double checked, and I did type `spear` for the enchantment slot in the code. I have submitted a bug report.
