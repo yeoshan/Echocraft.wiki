@@ -210,7 +210,9 @@
 
 **Actual Result:** There is not
 
-**Status:** 🟢 Resolved - Will be added to 1.2.1
+**Status:** 🟢 Resolved
+
+**Fixed in:** 1.2.1
 
 ***
 
@@ -242,6 +244,6 @@
 
 **Actual result:** The enchantments don't appear in the enchantment table and cannot be applied in an Anvil
 
-**Status:** 🔴 Not resolved
+**Status:** 🟢 Resolved
 
-**Notes:** I think this is a Minecraft bug. I double checked, and I did type `spear` for the enchantment slot in the code. I have submitted a bug report.
+**Fixed in:** 1.2.1
