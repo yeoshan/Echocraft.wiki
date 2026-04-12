@@ -228,7 +228,7 @@
 
 **Actual Result:** They do not
 
-**Status:** 🔴 Not resovled
+**Status:** 🟢 Resolved - will be fixed in next update
 
 ***
 
