@@ -42,9 +42,11 @@ class="lang-python">
 
 ## Usage
 ### Defense
-Echo Shields are used for blocking incoming attacks. Sneaking‌ causes a player to slow to a sneaking pace, and after 5 game ticks (0.25 seconds) incoming attacks are blocked, dealing no damage if the Echo Shield is held in the offhand. Echo Shields deal high knockback when blocking melee attacks, unless the entity is immune to knockback, and produce a shockwave around the player.
+Echo Shields are used for blocking incoming attacks. Sneaking‌ causes a player to slow to a sneaking pace, and after 5 game ticks (0.25 seconds) incoming attacks are blocked, dealing no damage. Echo Shields deal high knockback when blocking melee attacks, unless the entity is immune to knockback, and produce a shockwave around the player.
 
 Since it is impossible for custom shields to block attacks like the vanilla shield, the players get resistance 5 when holding the Echo Shield in the offhand.
 
 ## History
 **1.2.0:** Added the Echo Shield
+
+**1.2.1:** The Echo Shield can be used in both hands
