@@ -247,3 +247,15 @@
 **Status:** 🟢 Resolved
 
 **Fixed in:** 1.2.1
+
+***
+
+### BUG-015
+
+**Name:** The Echo Spear's animations are broken when using actions and stuff
+
+**Version:** 1.2.0 - 1.2.1
+
+**Description:** In first person, the echo spear appears sideways, clicking left click makes it move a bit but not normaly, the right click button does not trigger any animation, making it impossible to know if the player is using the charge attack and the stage
+
+**Status:** 🔴 Not resolved
