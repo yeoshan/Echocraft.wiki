@@ -196,6 +196,8 @@
 
 **Status:** 🟡 In progress
 
+**Note:** I managed to break the hitting, shield and spear animations while trying to fix this. Please help me
+
 ***
 
 ### ID: BUG-012
@@ -228,7 +230,9 @@
 
 **Actual Result:** They do not
 
-**Status:** 🟢 Resolved - will be fixed in next update
+**Status:** 🟢 Resolved
+
+**Fixed in:** v1.2.2
 
 ***
 
